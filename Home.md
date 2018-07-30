@@ -40,7 +40,7 @@ Also note: there are certain scripts that were used by us simply to run multiple
 
 -------------------------------------------------------------------------------------------------------------
 
-####Running an Experiment on a Single Graph:
+#### Running an Experiment on a Single Graph:
 
 The following two scripts are the base of all of our other experiment runners but also are useful on their own. They both take a single graph and run either the mincut or parallel connected components algorithm on that graph with varying numbers of processes, 5 trials each. Note that they both also require a host file (a list of your cluster’s nodes) and the maximum number of processes your system can run at once. If your system can run more than 40 processes, which was our maximum capacity, altering these two scripts to contain process numbers more suitable for your system would be strongly recommended. These scripts, as they are, will run 3, 4, 5, 6, 8, 10, 12, 16, 20, 24, 32, 40 processes, or up until the maximum processes input as the last parameter.
 
@@ -80,7 +80,7 @@ To run it exactly as we did:
 ```
 This will output 10 .txt files into test_results/mc_rmat_results, one for each of the different sized graphs.  
 
-#####mc_er_runner_mac.sh
+##### mc_er_runner_mac.sh
 
 Script for running tests on multiple sizes of Erdos-Renyi graphs, all degree 32.
 
