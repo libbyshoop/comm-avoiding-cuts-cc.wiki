@@ -5,4 +5,3 @@ We have created additional scripts in this repository to make it easier for educ
 
 ## How to test out this software
 
-To test the minimum cut algorithm
