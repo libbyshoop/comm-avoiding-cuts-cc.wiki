@@ -6,7 +6,7 @@ We have created additional scripts in this repository to make it easier for educ
 
 ## How to test out this software
 
-## Explanation of the Contents in MICROCLUSTER_TESTING
+# Explanation of the Contents in microcluster_testing
 
 The contents of this directory contain the necessary inputs and scripts to run our experiments and an results directory with our results.  
 
@@ -97,14 +97,42 @@ To run it exactly as we did:
 
 Scripts for runnings tests on multiple sizes of Erdos-Renyi graphs with varying degrees, but the same density.  This is also designed to be run without round robin scheduling.
 
+General Usage:
+```
+./mc_sparse_er_runner_no_rr_mac.sh  INPUT_DIR OUTPUT_DIR HOST_FILE MAX_PROCS
+```
+To run it exactly as we did:
+```
+./mc_sparse_er_runner_no_rr_mac.sh ../input_graphs/mc_er_inputs/ ../test_results/mc_sparse_er_no_rr_results/ 40
+```
+
+
 ##### mc_sparse_er_runner_rr_mac.sh
 
 This is the same as mc_sparse_er_runner_no_rr_mac.sh except that is designed with round robin scheduling.
+
+General Usage:
+```
+./mc_sparse_er_runner_rr_mac.sh INPUT_DIR OUTPUT_DIR HOST_FILE MAX_PROCS
+```
+To run it exactly as we did:
+```
+./mc_sparse_er_runner_rr_mac.sh ../input_graphs/mc_er_inputs/ ../test_results/mc_sparse_er_reults/
+```
+
 
 ##### mc_sparse_ws_runner_mac.sh
 
 Similar to the mc_sparse_er_runners this script runs on multiple sizes of graphs with matching density. However this script runs on Watts-Strogatz graphs instead.  
 
+General Usage:
+```
+./mc_sparse_ws_runner_mac.sh INPUT_DIR OUTPUT_DIR HOST_FILE MAX_PROCS
+```
+To run it exactly as we did:
+```
+./mc_sparse_ws_runner_mac.sh ../input_graphs/mc_ws_inputs/ ../test_results/mc_sparse_ws_results/
+```
 
 ##### pcc_fig_3_replicate.sh
 
@@ -120,12 +148,4 @@ To run it exactly as we did:
 ```
 
 
-
-
-
-
-
-
-
-
 
