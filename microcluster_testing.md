@@ -63,7 +63,7 @@ This script is designed for running the minimum cut algorithm on multiple size o
 
 General Usage:
 ```
-./mc_dense_rmat_runner_mac.sh INPUT_DIR OUTPUT_DIR MAX_PROCS
+./mc_dense_rmat_runner_mac.sh INPUT_DIR OUTPUT_DIR HOST_FILE MAX_PROCS
 ```
 
 To run it exactly as we did:
@@ -78,7 +78,7 @@ Script for running tests on multiple sizes of Erdos-Renyi graphs, all degree 32.
 
 General Usage:
 ```
-./mc_er_runner_mac.sh INPUT_DIR OUTPUT_DIR MAX_PROCS
+./mc_er_runner_mac.sh INPUT_DIR OUTPUT_DIR HOST_FILE MAX_PROCS
 ```
 To run it exactly as we did:
 ```
